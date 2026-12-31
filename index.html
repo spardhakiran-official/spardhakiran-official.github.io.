@@ -51,7 +51,9 @@ html[lang="kn"] .lede,html[lang="kn"] .hero p{font-size:17.5px}
 .langmenu button.on i{visibility:visible}
 .langmenu p{margin:8px 12px 6px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;font-weight:700;letter-spacing:.6px;color:var(--muted)}
 .langmenu .gl{display:grid;grid-template-columns:1fr 1fr;gap:2px}
-.langmenu .gl a{padding:9px 12px;border-radius:10px;text-decoration:none;font-size:14.5px}
+.langmenu .gl a{display:flex;justify-content:space-between;padding:9px 12px;border-radius:10px;text-decoration:none;font-size:14.5px}.langmenu .gl a span{color:var(--muted);font-size:12px}
+.langmenu p.lh{margin:4px 12px 4px;padding:0;border:0}
+.langmenu p small{display:block;font-weight:500;letter-spacing:0;margin-top:2px}
 .langmenu .gl a:hover{background:var(--gold-soft)}
 .serif{font-family:"Fraunces","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-optical-sizing:auto}
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
@@ -81,10 +83,11 @@ html[lang="kn"] .lede,html[lang="kn"] .hero p{font-size:17.5px}
 <details class="lang" id="lang" data-noi18n>
 <summary aria-label="Change language" title="Change language"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg><span id="langcur">EN</span><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></summary>
 <div class="langmenu">
+<p class="lh">Website language</p>
 <button type="button" data-lang="en"><span>English</span><i>✓</i></button>
 <button type="button" data-lang="kn"><span lang="kn">ಕನ್ನಡ</span><i>✓</i></button>
-<p>More languages · Google Translate</p>
-<div class="gl"><a data-tl="hi" target="_blank" rel="noopener">हिन्दी</a><a data-tl="mr" target="_blank" rel="noopener">मराठी</a><a data-tl="te" target="_blank" rel="noopener">తెలుగు</a><a data-tl="ta" target="_blank" rel="noopener">தமிழ்</a><a data-tl="ml" target="_blank" rel="noopener">മലയാളം</a><a data-tl="ur" target="_blank" rel="noopener">اردو</a><a data-tl="gu" target="_blank" rel="noopener">ગુજરાતી</a><a data-tl="bn" target="_blank" rel="noopener">বাংলা</a></div>
+<p>Other languages <small>· opens Google Translate in a new tab</small></p>
+<div class="gl"><a data-tl="hi" target="_blank" rel="noopener">हिन्दी<span>↗</span></a><a data-tl="mr" target="_blank" rel="noopener">मराठी<span>↗</span></a><a data-tl="te" target="_blank" rel="noopener">తెలుగు<span>↗</span></a><a data-tl="ta" target="_blank" rel="noopener">தமிழ்<span>↗</span></a><a data-tl="ml" target="_blank" rel="noopener">മലയാളം<span>↗</span></a><a data-tl="ur" target="_blank" rel="noopener">اردو<span>↗</span></a><a data-tl="gu" target="_blank" rel="noopener">ગુજરાતી<span>↗</span></a><a data-tl="bn" target="_blank" rel="noopener">বাংলা<span>↗</span></a></div>
 </div>
 </details>
 <button type="button" id="themebtn" aria-label="Switch to dark mode" title="Switch light / dark" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:18px;cursor:pointer;display:grid;place-items:center">🌙</button>
