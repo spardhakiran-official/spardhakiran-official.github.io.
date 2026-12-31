@@ -42,10 +42,10 @@ a{color:inherit}
 <body>
 <header>
 <nav id="nav" style="position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);border-bottom:1px solid var(--line)">
-<div style="max-width:1200px;margin:0 auto;padding:0 20px;height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px">
+<div class="navbar" style="max-width:1200px;margin:0 auto;padding:0 20px;height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px">
 <a href="#top" style="display:flex;align-items:center;gap:12px;text-decoration:none">
 <img class="logo logo-l" src="assets/logo-512.png" srcset="assets/logo-128.png 128w, assets/logo-256.png 256w, assets/logo-512.png 512w" sizes="64px" width="64" height="64" decoding="async" alt="Spardha Kiran Coaching Classes logo"><img class="logo logo-d" src="assets/logo-dark-512.png" srcset="assets/logo-dark-128.png 128w, assets/logo-dark-256.png 256w, assets/logo-dark-512.png 512w" sizes="64px" width="64" height="64" decoding="async" alt="Spardha Kiran Coaching Classes logo">
-<span style="line-height:1.1"><span class="serif" style="display:block;font-size:20px;font-weight:600;letter-spacing:-.2px">Spardha Kiran</span><span style="font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--muted)">Coaching Classes · Jamkhandi</span></span>
+<span class="brandtxt" style="line-height:1.1"><span class="serif" style="display:block;font-size:20px;font-weight:600;letter-spacing:-.2px">Spardha Kiran</span><span style="font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--muted)">Coaching Classes · Jamkhandi</span></span>
 </a>
 <div class="navlinks" style="display:flex;gap:4px;font-size:14.5px;font-weight:600">
 <a href="#programs" style="text-decoration:none;padding:8px 12px;border-radius:10px">Programs</a>
@@ -57,7 +57,7 @@ a{color:inherit}
 <div style="display:flex;gap:10px;align-items:center">
 <a href="tel:+919538135121" class="navphone" style="font-size:14.5px;font-weight:700;text-decoration:none;color:var(--ink2)">95381 35121</a>
 <button type="button" id="themebtn" aria-label="Switch to dark mode" title="Switch light / dark" style="width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:18px;cursor:pointer;display:grid;place-items:center">🌙</button>
-<a href="#enquire" style="background:var(--navy);color:#fff;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;font-size:14.5px;white-space:nowrap">Enquire now</a>
+<a href="#enquire" class="navcta" style="background:var(--navy);color:#fff;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;font-size:14.5px;white-space:nowrap">Enquire now</a>
 <details class="burger" id="burger" style="position:relative">
 <summary aria-label="Open menu" style="list-style:none;cursor:pointer;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;font-size:18px">☰</summary>
 <div style="position:absolute;right:0;top:54px;width:240px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:8px;display:grid;box-shadow:var(--shadow)">
@@ -72,7 +72,7 @@ a{color:inherit}
 <div class="hero" style="position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:56px 20px 64px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;min-height:min(calc(100svh - 80px),820px)">
 <div>
 <p style="display:inline-flex;align-items:center;gap:10px;margin:0 0 26px;font-size:13.5px;font-weight:600;color:var(--ink2);animation:up .7s both"><span style="width:8px;height:8px;border-radius:50%;background:#1f7a4d;animation:ping 1.8s infinite"></span>Admissions open for 2027–28 · Classes 3 to 7</p>
-<h1 class="serif" style="margin:0;font-size:clamp(40px,5.6vw,72px);line-height:1.02;letter-spacing:-1.6px;font-weight:500;animation:up .8s .08s both">Every child deserves a seat at the <em style="font-style:italic;color:var(--gold);position:relative;white-space:nowrap">best schools<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;left:0;bottom:-10px;width:100%;height:14px"><path d="M4 12 C 80 2, 200 2, 296 10" fill="none" stroke="#d9a441" stroke-width="4" stroke-linecap="round" stroke-dasharray="320" stroke-dashoffset="320" style="animation:draw 1s 1s ease-out forwards"/></svg></em> in India.</h1>
+<h1 class="serif herotitle" style="margin:0;font-size:clamp(40px,5.6vw,72px);line-height:1.02;letter-spacing:-1.6px;font-weight:500;animation:up .8s .08s both">Every child deserves a seat at the <em style="font-style:italic;color:var(--gold);position:relative;white-space:nowrap">best schools<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;left:0;bottom:-10px;width:100%;height:14px"><path d="M4 12 C 80 2, 200 2, 296 10" fill="none" stroke="#d9a441" stroke-width="4" stroke-linecap="round" stroke-dasharray="320" stroke-dashoffset="320" style="animation:draw 1s 1s ease-out forwards"/></svg></em> in India.</h1>
 <p style="margin:30px 0 0;font-size:19px;color:var(--muted);max-width:560px;animation:up .8s .16s both">Focused coaching for Navodaya, Sainik School, Morarji Desai, Adarsha and Alva's entrances, with our own study books, weekly OMR tests, and safe hostels with good food in Jamkhandi.</p>
 <p lang="kn" style="margin:12px 0 0;font-size:16px;color:var(--gold);font-weight:600;animation:up .8s .2s both">ಗ್ರಾಮೀಣ ಮತ್ತು ನಗರದ ಮಕ್ಕಳ ಯಶಸ್ಸಿನ ಕಿರಣ</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;animation:up .8s .26s both">
@@ -153,7 +153,7 @@ section[id]{scroll-margin-top:92px}
 </style>
 <section class="sec" id="why">
 <div class="wrap why">
-<div class="reveal" style="position:sticky;top:110px">
+<div class="reveal whyhead" style="position:sticky;top:110px">
 <span class="kicker">Why Spardha Kiran</span>
 <h2 class="h2">Coaching, care and <em>a second home</em>.</h2>
 <p class="lede">City-level entrance preparation for every child, whether they come from a village or a town. We teach, we test, we take care, and we keep parents informed.</p>
@@ -194,7 +194,7 @@ section[id]{scroll-margin-top:92px}
 <article class="pc reveal"><span class="tag">RMSA · CLASS 6</span><h3>Adarsha Vidyalaya</h3><p>Targeted practice for the Adarsha Vidyalaya entrance.</p><a href="#enquire" data-exam="Adarsha Vidyalaya">Enquire for Adarsha →</a></article>
 <article class="pc reveal"><span class="tag">ALVA'S &amp; MORE</span><h3>Alva's and other schools</h3><p>Preparation for Alva's and other residential school entrances.</p><a href="#enquire" data-exam="Alva's">Enquire for Alva's →</a></article>
 </div>
-<div class="reveal" style="margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px" id="batches">
+<div class="reveal batches3" style="margin-top:16px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px" id="batches">
 <div style="border-top:1px solid rgba(255,255,255,.14);padding-top:22px"><div class="serif" style="font-size:22px">Regular batch</div><div style="color:#b6bdcb;font-size:15px">June to February · full-day classes · Classes 3 to 7</div></div>
 <div style="border-top:1px solid #d9a441;padding-top:22px"><div class="serif" style="font-size:22px;color:#d9a441">Residential batch</div><div style="color:#b6bdcb;font-size:15px">Coaching with hostel, food and supervised study hours</div></div>
 <div style="border-top:1px solid rgba(255,255,255,.14);padding-top:22px"><div class="serif" style="font-size:22px">Summer camp</div><div style="color:#b6bdcb;font-size:15px">April and May · Classes 3 to 10 · strong foundations</div></div>
@@ -329,7 +329,7 @@ section[id]{scroll-margin-top:92px}
 </ul>
 </div>
 <div class="hcards reveal">
-<div class="hc" style="background:#071a36;color:#f3efe6;grid-row:span 2;min-height:394px"><span class="e">🍲</span><b class="serif" style="font-size:28px;font-weight:500;line-height:1.15">Home-style meals, cooked fresh every day</b><small style="margin-top:8px">Breakfast, lunch, evening snacks and dinner, with clean drinking water always.</small></div>
+<div class="hc hcbig" style="background:#071a36;color:#f3efe6;grid-row:span 2;min-height:394px"><span class="e">🍲</span><b class="serif" style="font-size:28px;font-weight:500;line-height:1.15">Home-style meals, cooked fresh every day</b><small style="margin-top:8px">Breakfast, lunch, evening snacks and dinner, with clean drinking water always.</small></div>
 <div class="hc" style="background:var(--gold-soft)"><span class="e">🛡️</span><b>Separate hostels</b><small>Boys and girls in different buildings, with wardens</small></div>
 <div class="hc" style="background:var(--paper);border:1px solid var(--line)"><span class="e">📖</span><b>Study hours</b><small>Supervised every evening, with regular updates to parents</small></div>
 </div>
@@ -516,6 +516,50 @@ a.cline:hover b{color:var(--gold)}
 </footer>
 <a class="fab" href="https://wa.me/919538135121?text=Hello%20Spardha%20Kiran%2C%20I%20would%20like%20admission%20details." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬 WhatsApp us</a>
 <div class="mbar"><a href="tel:+919538135121" style="border:1px solid var(--line)">📞 Call</a><a href="https://wa.me/919538135121?text=Hello%20Spardha%20Kiran%2C%20I%20would%20like%20admission%20details." target="_blank" rel="noopener" style="border:1px solid var(--line)">💬 WhatsApp</a><a href="#enquire" style="background:var(--navy);color:#fff">Enquire now</a></div>
+<style>
+/* Phones and tablets */
+html,body{overflow-x:clip}
+img,svg{max-width:100%}
+@media (max-width:1020px){.hero{gap:36px!important}}
+@media (max-width:920px){.whyhead{position:static!important}}
+@media (max-width:820px){.batches3{grid-template-columns:1fr!important;gap:0!important}.batches3>div{padding:18px 0!important}}
+@media (max-width:640px){
+  .navbar{height:66px!important;padding:0 14px!important;gap:10px!important}
+  .navbar .logo{width:46px;height:46px}
+  .navcta{display:none!important}
+  .brandtxt .serif{font-size:17px!important}
+  .brandtxt span:last-child{font-size:9.5px!important;letter-spacing:1.4px!important}
+  html{scroll-padding-top:76px}section[id]{scroll-margin-top:76px}
+  .hero{padding:32px 16px 44px!important}
+  .herotitle{font-size:clamp(32px,9.4vw,44px)!important;letter-spacing:-.8px!important}
+  .herotitle em{white-space:normal!important}
+  .hero p{font-size:16.5px!important}
+  .hero a[href="#enquire"],.hero a[href="#practice"]{flex:1 1 100%;text-align:center}
+  .bento{grid-template-columns:1fr!important}
+  .bento>div{grid-column:auto!important}
+  .clock b{font-size:24px}
+  .clock>div{padding:8px 4px}
+  .wrap{padding:0 16px}
+  .sec{padding:72px 0}
+  .h2{font-size:clamp(28px,8vw,38px)}
+  .lede{font-size:16.5px}
+  .witem{padding:22px}
+  .pc{padding:24px;min-height:0}
+  .panel{padding:20px}
+  .seg{display:flex;width:100%}.seg button{flex:1;padding:11px 8px}
+  .q h3{font-size:18px}
+  .steps{grid-template-columns:1fr!important;row-gap:24px}
+  .hcards{grid-template-columns:1fr!important}
+  .hcbig{grid-row:auto!important;min-height:220px!important}
+  .day li{grid-template-columns:1fr;gap:2px}
+  .team,.online{padding:24px!important;border-radius:22px}
+  .form{padding:20px}
+  .two{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr!important}
+  .faq summary{font-size:16px}
+}
+@media (max-width:380px){.brandtxt span:last-child{display:none}.qopts{grid-template-columns:1fr 1fr}}
+</style>
 <script>
 (function(){
   var d=document,root=d.documentElement;root.classList.add('js');
